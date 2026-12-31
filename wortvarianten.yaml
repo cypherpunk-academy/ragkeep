@@ -1,0 +1,27 @@
+# Wortvarianten für die Suche, gültig für alle Bücher.
+#
+# Jede Zeile ist eine Gruppe gleichbedeutender Formen. Enthält eine Suchanfrage eine
+# davon, sucht die Wortsuche auch nach den anderen. Texte und Embeddings ändern sich nicht,
+# neue Einträge wirken sofort.
+#
+# Nur eindeutige Wörter eintragen, am besten Eigennamen. Je Form genau ein Wort.
+# Genitiv-s (Parsifals) wird erkannt. Alte und neue Rechtschreibung (Theil/Teil)
+# gehört nicht hierher, die behandeln die Wortlisten in ragPrep.
+
+# Parzival: Namen in Simrocks Übersetzung und geläufige andere Formen
+- [Parzival, Parsifal, Perceval]
+- [Gurnemans, Gurnemanz]
+- [Anfortas, Amfortas]
+- [Herzeleide, Herzeloyde, Herzeloide]
+- [Trevrezent, Trevrizent]
+- [Klinschor, Klingsor, Clinschor]
+- [Kondrie, Kundrie, Cundrie, Kundry]
+- [Kondwiramur, Condwiramurs, Kondwiramurs]
+- [Feirefiss, Feirefiß, Feirefiz]
+- [Loherangrin, Loherangrein, Lohengrin]
+- [Monsalväsch, Monsalväsche, Munsalvaesche, Munsalväsche, Montsalvat]
+- [Gahmuret, Gamuret]
+- [Kunneware, Cunneware]
+- [Klamide, Clamide]
+- [Jeschute, Jeschüte]
+- [Gawan, Gawain, Gawein]
